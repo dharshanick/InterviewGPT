@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+vectorstore/
+data/resumes/
+venv/
+resume.pdf
